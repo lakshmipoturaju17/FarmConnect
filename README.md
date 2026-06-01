@@ -1,0 +1,1 @@
+FarmConnect is a Java-based web application that connects farmers directly with buyers. It helps farmers sell their products without middlemen and allows consumers to buy fresh agricultural products at fair prices.
